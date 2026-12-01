@@ -10,10 +10,10 @@
     "build": "slidev build slides.md"
   },
   "dependencies": {
-    "@slidev/client": "53.0.0",
+    "@slidev/client": "53.2.0",
     "@slidev/theme-default": "0.25.0",
     "slidev-addon-slidepilot": "workspace:*",
-    "vue": "^3.5.43"
+    "vue": "^3.5.46"
   },
   "devDependencies": {
     "@slidev/cli": "53.0.0"
