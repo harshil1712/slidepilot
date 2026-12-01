@@ -16,6 +16,6 @@
     "vue": "^3.5.43"
   },
   "devDependencies": {
-    "@slidev/cli": "53.0.0"
+    "@slidev/cli": "53.2.0"
   }
 }
